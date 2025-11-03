@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <title>Seatwork #2</title>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+
+    <style>
+        body {
+            background-color: rgb(160, 183, 190);
+        }
+
+
+    </style>
+</head>
+<body>
+    <div class="container mx-auto p-2 m-5" style="width: 500px; border-color: rgb(0, 113, 128); border-style: solid; border-radius: 10px; background-color: rgb(255, 255, 255);">
+        <div style="text-align: center;">
+            <h1 style="color: rgb(112, 197, 227);">Student Grade Calculator</h1>
+            <br>
+            <div class="col d-flex">
+                <label for="" style="background-color: aquamarine; border-radius: 10px 0px 0px 10px;">First Name</label>
+                <input type="text" id="Fname" class="form-control" style="border-radius: 0px 10px 10px 0px; border: 2px solid lightblue;" placeholder="Luis">
+            </div>
+            <br>    
+            <div class="col d-flex">
+                <label for="" style="background-color: aquamarine; border-radius: 10px 0px 0px 10px;">Last Name</label>
+                <input type="text" id="Lname" class="form-control" style="border-radius: 0px 10px 10px 0px; border: 2px solid lightblue;" placeholder="Nazareno">
+            </div>
+
+            <br>
+            <br>
+            
+            <div>
+                <h2>Enter your Grades:</h2>
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-6 d-flex align-items-center mb-3">
+                            <label for="" style="background-color: aquamarine; border-radius: 10px 0px 0px 10px; padding: 5px; width: 100px; text-align: center;">Science</label>
+                            <input type="text" id="science" class="form-control" style="border-radius: 0px 10px 10px 0px; border: 2px solid lightblue;" placeholder="84">
+                        </div>
+                        <div class="col-md-6 d-flex align-items-center mb-3">
+                            <label for="" style="background-color: aquamarine; border-radius: 10px 0px 0px 10px; padding: 5px; width: 100px; text-align: center;">Math</label>
+                            <input type="text" id="Math" class="form-control" style="border-radius: 0px 10px 10px 0px; border: 2px solid lightblue;" placeholder="84">
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-6 d-flex align-items-center mb-3">
+                            <label for="" style="background-color: aquamarine; border-radius: 10px 0px 0px 10px; padding: 5px; width: 100px; text-align: center;">English</label>
+                            <input type="text" id="English" class="form-control" style="border-radius: 0px 10px 10px 0px; border: 2px solid lightblue;" placeholder="84">
+                        </div>
+                        <div class="col-md-6 d-flex align-items-center mb-3">
+                            <label for="" style="background-color: aquamarine; border-radius: 10px 0px 0px 10px; padding: 5px; width: 100px; text-align: center;">Filipino</label>
+                            <input type="text" id="Filipino" class="form-control" style="border-radius: 0px 10px 10px 0px; border: 2px solid lightblue;" placeholder="84">
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-6 d-flex align-items-center mb-3">
+                            <label for="" style="background-color: aquamarine; border-radius: 10px 0px 0px 10px; padding: 5px; width: 100px; text-align: center;">ICT</label>
+                            <input type="text" id="ICT" class="form-control" style="border-radius: 0px 10px 10px 0px; border: 2px solid lightblue;" placeholder="84">
+                        </div>
+                        <div class="col-md-6 d-flex align-items-center mb-3">
+                            <label for="" style="background-color: aquamarine; border-radius: 10px 0px 0px 10px; padding: 5px; width: 100px; text-align: center;">PE</label>
+                            <input type="text" id="PE" class="form-control" style="border-radius: 0px 10px 10px 0px; border: 2px solid lightblue;" placeholder="84">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <br>
+
+            <div class="flex-grow-1 text-center">
+                <button type="submit" class="btn" py-click="Calculate" style="background-color: rgb(248, 248, 248); color: black;">
+                    Submit Order
+                </button>
+            </div>
+
+
+            <div class="container" style="text-align: left; border: 2px solid lightblue; border-radius: 10px; padding: 10px; margin-top: 20px; background-color: rgb(134, 199, 255);">
+                <h4 id="name">Your Name will appear here.</h4>
+                <p id="grades">Your Subject Grades will Appear here.</p>
+                <h4 id="average">Your total average will appear here.</h4>
+            </div>
+
+            <script type="py" src="main.py"></script>
+        </div>
+    </div>
+</body>
+</html>
